@@ -1,0 +1,455 @@
+[2025-12-05 03:17:31] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 406
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(406): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#4 {main}
+
+[2025-12-05 03:17:48] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 406
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(406): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#4 {main}
+
+[2025-12-05 03:17:56] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 406
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(406): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#4 {main}
+
+[2025-12-05 03:23:34] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 406
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(406): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#4 {main}
+
+[2025-12-05 03:24:09] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 406
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(406): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#4 {main}
+
+[2025-12-05 03:24:14] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 406
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(406): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#4 {main}
+
+[2025-12-05 03:24:23] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 406
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(406): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#4 {main}
+
+[2025-12-05 03:24:57] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 406
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(406): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#4 {main}
+
+[2025-12-12 18:40:09] Exception: Database connection failed in C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php on line 28
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php(35): App\Core\Database\Connection->__construct()
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Models\Entities\User.php(21): App\Core\Database\Connection::getInstance()
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Models\Repositories\UserRepository.php(18): App\Models\Entities\User->__construct()
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Models\Services\AuthService.php(23): App\Models\Repositories\UserRepository->__construct()
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Auth.php(20): App\Models\Services\AuthService->__construct()
+#5 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(403): App\Http\Controllers\Auth->__construct()
+#6 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Auth@showSignup', Array)
+#7 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#8 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#9 {main}
+
+[2025-12-12 18:40:44] Exception: Database connection failed in C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php on line 28
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php(35): App\Core\Database\Connection->__construct()
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Models\Entities\User.php(21): App\Core\Database\Connection::getInstance()
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Models\Repositories\UserRepository.php(18): App\Models\Entities\User->__construct()
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Models\Services\AuthService.php(23): App\Models\Repositories\UserRepository->__construct()
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Auth.php(20): App\Models\Services\AuthService->__construct()
+#5 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(403): App\Http\Controllers\Auth->__construct()
+#6 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Auth@showSignup', Array)
+#7 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#8 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#9 {main}
+
+[2025-12-12 18:41:17] Exception: Database connection failed in C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php on line 28
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php(35): App\Core\Database\Connection->__construct()
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Models\Entities\User.php(21): App\Core\Database\Connection::getInstance()
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Models\Repositories\UserRepository.php(18): App\Models\Entities\User->__construct()
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Models\Services\AuthService.php(23): App\Models\Repositories\UserRepository->__construct()
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Auth.php(20): App\Models\Services\AuthService->__construct()
+#5 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(403): App\Http\Controllers\Auth->__construct()
+#6 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Auth@showSignup', Array)
+#7 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#8 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#9 {main}
+
+[2025-12-12 18:41:52] Exception: Database connection failed in C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php on line 28
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php(35): App\Core\Database\Connection->__construct()
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Models\Entities\User.php(21): App\Core\Database\Connection::getInstance()
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Models\Repositories\UserRepository.php(18): App\Models\Entities\User->__construct()
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Models\Services\AuthService.php(23): App\Models\Repositories\UserRepository->__construct()
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Auth.php(20): App\Models\Services\AuthService->__construct()
+#5 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(403): App\Http\Controllers\Auth->__construct()
+#6 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Auth@showSignup', Array)
+#7 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#8 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#9 {main}
+
+[2025-12-12 18:42:27] Exception: Database connection failed in C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php on line 28
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php(35): App\Core\Database\Connection->__construct()
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Models\Entities\User.php(21): App\Core\Database\Connection::getInstance()
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Models\Repositories\UserRepository.php(18): App\Models\Entities\User->__construct()
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Models\Services\AuthService.php(23): App\Models\Repositories\UserRepository->__construct()
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Auth.php(20): App\Models\Services\AuthService->__construct()
+#5 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(403): App\Http\Controllers\Auth->__construct()
+#6 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('Auth@showSignup', Array)
+#7 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#8 C:\xampp\htdocs\Style_Haus\public\index.php(52): App\Core\Application->run()
+#9 {main}
+
+[2025-12-14 12:45:25] Exception: Controller file not found: C:\xampp\htdocs\Style_Haus\app\Http\Core/../Controllers/AuthController.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 433
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('AuthController@...', Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(53): App\Core\Application->run()
+#3 {main}
+
+[2025-12-14 12:46:09] Exception: Controller file not found: C:\xampp\htdocs\Style_Haus\app\Http\Core/../Controllers/AuthController.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 433
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('AuthController@...', Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(53): App\Core\Application->run()
+#3 {main}
+
+[2025-12-14 12:46:51] Exception: Controller file not found: C:\xampp\htdocs\Style_Haus\app\Http\Core/../Controllers/AuthController.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 433
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(218): App\Core\Application->executeHandler('AuthController@...', Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(178): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(53): App\Core\Application->run()
+#3 {main}
+
+[2025-12-25 15:12:36] ReflectionException: Method App\Http\Controllers\Blog::post() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 730
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(730): ReflectionMethod->__construct('App\\Http\\Contro...', 'post')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(462): App\Core\Application->executeHandler('Blog@post', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(413): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#4 {main}
+
+[2025-12-28 06:25:37] Exception: Invalid route handler in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 755
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(463): App\Core\Application->executeHandler(NULL, Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(373): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#3 {main}
+
+[2025-12-28 06:26:12] Exception: Invalid route handler in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 755
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(463): App\Core\Application->executeHandler(NULL, Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(373): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#3 {main}
+
+[2025-12-28 06:26:47] Exception: Invalid route handler in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 755
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(463): App\Core\Application->executeHandler(NULL, Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(373): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#3 {main}
+
+[2025-12-28 06:27:20] Exception: Invalid route handler in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 755
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(463): App\Core\Application->executeHandler(NULL, Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(373): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#3 {main}
+
+[2025-12-28 06:27:42] Exception: Invalid route handler in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 755
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(463): App\Core\Application->executeHandler(NULL, Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(373): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#3 {main}
+
+[2025-12-28 06:27:55] Exception: Invalid route handler in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 755
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(463): App\Core\Application->executeHandler(NULL, Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(373): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#3 {main}
+
+[2025-12-28 06:28:30] Exception: Invalid route handler in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 755
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(463): App\Core\Application->executeHandler(NULL, Array)
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(373): App\Core\Application->loadController()
+#2 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#3 {main}
+
+[2025-12-28 16:09:29] Exception: View file not found: ../resources/views/pages/home/home.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Controller.php on line 149
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Home.php(37): App\Http\Controllers\Home->view('pages/home/home', Array)
+#1 [internal function]: App\Http\Controllers\Home->index(Object(App\Core\Request), Object(App\Core\Response))
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(831): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Home@index', Array)
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#5 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#6 {main}
+
+[2025-12-28 16:11:10] Exception: View file not found: ../resources/views/pages/home/home.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Controller.php on line 149
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Home.php(37): App\Http\Controllers\Home->view('pages/home/home', Array)
+#1 [internal function]: App\Http\Controllers\Home->index(Object(App\Core\Request), Object(App\Core\Response))
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(831): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Home@index', Array)
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#5 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#6 {main}
+
+[2025-12-28 16:11:41] Exception: View file not found: ../resources/views/pages/home/home.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Controller.php on line 149
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Home.php(37): App\Http\Controllers\Home->view('pages/home/home', Array)
+#1 [internal function]: App\Http\Controllers\Home->index(Object(App\Core\Request), Object(App\Core\Response))
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(831): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Home@index', Array)
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#5 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#6 {main}
+
+[2025-12-28 16:12:31] Exception: View file not found: ../resources/views/pages/home/home.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Controller.php on line 149
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Home.php(37): App\Http\Controllers\Home->view('pages/home/home', Array)
+#1 [internal function]: App\Http\Controllers\Home->index(Object(App\Core\Request), Object(App\Core\Response))
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(831): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Home@index', Array)
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#5 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#6 {main}
+
+[2025-12-28 16:12:55] Exception: View file not found: ../resources/views/pages/home/home.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Controller.php on line 149
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Home.php(37): App\Http\Controllers\Home->view('pages/home/home', Array)
+#1 [internal function]: App\Http\Controllers\Home->index(Object(App\Core\Request), Object(App\Core\Response))
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(831): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Home@index', Array)
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#5 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#6 {main}
+
+[2025-12-28 16:31:26] Exception: View file not found: C:\xampp\htdocs\Style_Haus\app\Http\Core/../../resources/views/pages/home/home.php in C:\xampp\htdocs\Style_Haus\app\Http\Core\Controller.php on line 144
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Home.php(39): App\Http\Controllers\Home->view('pages/home/home', Array)
+#1 [internal function]: App\Http\Controllers\Home->index(Object(App\Core\Request), Object(App\Core\Response))
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(831): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Home@index', Array)
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#5 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#6 {main}
+
+[2025-12-28 16:46:01] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#4 {main}
+
+[2025-12-28 19:07:44] ReflectionException: Method App\Http\Controllers\Blog::post() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'post')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Blog@post', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#4 {main}
+
+[2025-12-28 19:08:21] ReflectionException: Method App\Http\Controllers\Blog::post() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'post')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Blog@post', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#4 {main}
+
+[2025-12-28 23:27:24] ReflectionException: Method App\Http\Controllers\Blog::post() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'post')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Blog@post', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#4 {main}
+
+[2025-12-28 23:27:36] ReflectionException: Method App\Http\Controllers\Blog::post() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'post')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Blog@post', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#4 {main}
+
+[2026-01-01 06:45:47] Exception: Database connection failed. Check error logs for details. in C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php on line 41
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Models\Entities\User.php(21): App\Core\Database\Connection::getInstance()
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Models\Repositories\UserRepository.php(18): App\Models\Entities\User->__construct()
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Models\Services\AuthService.php(23): App\Models\Repositories\UserRepository->__construct()
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Auth.php(21): App\Models\Services\AuthService->__construct()
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(806): App\Http\Controllers\Auth->__construct()
+#5 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Auth@showSignup', Array)
+#6 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#7 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#8 {main}
+
+[2026-01-01 06:46:29] Exception: Database connection failed. Check error logs for details. in C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php on line 41
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Models\Entities\User.php(21): App\Core\Database\Connection::getInstance()
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Models\Repositories\UserRepository.php(18): App\Models\Entities\User->__construct()
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Models\Services\AuthService.php(23): App\Models\Repositories\UserRepository->__construct()
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Auth.php(21): App\Models\Services\AuthService->__construct()
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(806): App\Http\Controllers\Auth->__construct()
+#5 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Auth@showSignup', Array)
+#6 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#7 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#8 {main}
+
+[2026-01-01 06:47:08] Exception: Database connection failed. Check error logs for details. in C:\xampp\htdocs\Style_Haus\app\Http\Core\Database\Connection.php on line 41
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Models\Entities\User.php(21): App\Core\Database\Connection::getInstance()
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Models\Repositories\UserRepository.php(18): App\Models\Entities\User->__construct()
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Models\Services\AuthService.php(23): App\Models\Repositories\UserRepository->__construct()
+#3 C:\xampp\htdocs\Style_Haus\app\Http\Controllers\Auth.php(21): App\Models\Services\AuthService->__construct()
+#4 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(806): App\Http\Controllers\Auth->__construct()
+#5 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Auth@showSignup', Array)
+#6 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#7 C:\xampp\htdocs\Style_Haus\public\index.php(90): App\Core\Application->run()
+#8 {main}
+
+[2026-01-11 06:02:08] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:03:36] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:04:17] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:05:27] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:06:11] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:06:52] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:07:41] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:08:32] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:09:11] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:09:53] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:10:34] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:11:24] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:12:01] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
+[2026-01-11 06:12:41] ReflectionException: Method App\Http\Controllers\Shop::category() does not exist in C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php on line 809
+Stack Trace:
+#0 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(809): ReflectionMethod->__construct('App\\Http\\Contro...', 'category')
+#1 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(489): App\Core\Application->executeHandler('Shop@category', Array)
+#2 C:\xampp\htdocs\Style_Haus\app\Http\Core\Application.php(336): App\Core\Application->loadController()
+#3 C:\xampp\htdocs\Style_Haus\public\index.php(108): App\Core\Application->run()
+#4 {main}
+
