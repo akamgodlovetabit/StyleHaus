@@ -1,0 +1,183 @@
+{
+    "name": "SAMMY_STYLEHAUS",
+    "short_name": "STYLEHAUS",
+    "description": "Sustainable luxury fashion boutique and style blog",
+    "start_url": "/?source=pwa",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#ffffff",
+    "theme_color": "#2a2a2a",
+    "categories": ["fashion", "shopping", "lifestyle", "sustainability"],
+    "icons": [
+      {
+        "src": "/ico/file-6nbRtcG68ugaGHk2Fowih3.webp",
+        "sizes": "72x72",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/ico/file-Bq9UWk5sn8kk84TmLZDeu1.webp",
+        "sizes": "96x96",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "ico/file-6nbRtcG68ugaGHk2Fowih3.webp",
+        "sizes": "128x128",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/ico/file-Bq9UWk5sn8kk84TmLZDeu1.webp",
+        "sizes": "144x144",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/ico/file-6nbRtcG68ugaGHk2Fowih3.webp",
+        "sizes": "152x152",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/ico/pzAY2mYdx5eFsBLPXb35A.webp",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "/ico/file-6nbRtcG68ugaGHk2Fowih3.webp",
+        "sizes": "256x256",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/ico/file-Bq9UWk5sn8kk84TmLZDeu1.webp",
+        "sizes": "384x384",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "/ico/pzAY2mYdx5eFsBLPXb35A.webp",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ],
+    "screenshots": [
+      {
+        "src": "/package/image/Dresses/WhatsApp Image 2025-03-09 at 12.49.57_618f936c.jpg",
+        "sizes": "1080x1920",
+        "type": "image/png",
+        "form_factor": "narrow",
+        "label": "SAMMY_STYLEHAUS Homepage (Dark Mode)"
+      },
+      {
+        "src": "/package/image/Dresses/WhatsApp Image 2025-03-09 at 12.50.03_e527d9ab.jpg",
+        "sizes": "1080x1920",
+        "type": "image/png",
+        "form_factor": "narrow",
+        "label": "SAMMY_STYLEHAUS Homepage (Light Mode)"
+      },
+      {
+        "src": "/package/image/Dresses/WhatsApp Image 2025-03-09 at 12.50.04_e1daa586.jpg",
+        "sizes": "1080x1920",
+        "type": "image/png",
+        "form_factor": "narrow",
+        "label": "Product Page"
+      },
+      {
+        "src": "/package/image/Dresses/WhatsApp Image 2025-03-09 at 12.50.03_e527d9ab.jpg",
+        "sizes": "1920x1080",
+        "type": "image/png",
+        "form_factor": "wide",
+        "label": "Desktop Homepage"
+      }
+    ],
+    "shortcuts": [
+      {
+        "name": "New Arrivals",
+        "short_name": "New",
+        "description": "View our latest products",
+        "url": "/shop/new-arrivals",
+        "icons": [
+          {
+            "src": "/package/image/Products/pexels-pixabay-160599.jpg",
+            "sizes": "96x96",
+            "type": "image/png"
+          }
+        ]
+      },
+      {
+        "name": "Blog",
+        "short_name": "Blog",
+        "description": "Read our latest articles",
+        "url": "/blog",
+        "icons": [
+          {
+            "src": "/package/image/Products/pexels-nietjuhart-934070.jpg",
+            "sizes": "96x96",
+            "type": "image/png"
+          }
+        ]
+      },
+      {
+        "name": "Sale",
+        "short_name": "Sale",
+        "description": "View discounted items",
+        "url": "/shop/sale",
+        "icons": [
+          {
+            "src": "/package/image/Products/pexels-sachinbhartiphotography-1631181.jpg",
+            "sizes": "96x96",
+            "type": "image/png"
+          }
+        ]
+      }
+    ],
+    "related_applications": [
+      {
+        "platform": "webapp",
+        "url": "https://www.sammystylehaus.com/app.webmanifest"
+      }
+    ],
+    "prefer_related_applications": false,
+    "launch_handler": {
+      "client_mode": "navigate-existing"
+    },
+    "file_handlers": [
+      {
+        "action": "/open-file",
+        "accept": {
+          "text/csv": [".csv"]
+        },
+        "icons": [
+          {
+            "src": "/ico/file-Bq9UWk5sn8kk84TmLZDeu1.webp",
+            "sizes": "64x64",
+            "type": "image/png"
+          }
+        ]
+      }
+    ],
+    "share_target": {
+      "action": "/share",
+      "method": "GET",
+      "enctype": "application/x-www-form-urlencoded",
+      "params": {
+        "title": "title",
+        "text": "text",
+        "url": "url"
+      }
+    },
+    "protocol_handlers": [
+      {
+        "protocol": "web+sammystylehaus",
+        "url": "/open?url=%s"
+      }
+    ],
+    "edge_side_panel": {
+      "preferred_width": 400
+    }
+  }
